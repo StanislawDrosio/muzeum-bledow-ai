@@ -1,0 +1,16 @@
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Edytory
+.idea/
+.vscode/
+*.swp
+*~
+
+# Sekrety — nie dodawaj kluczy ani haseł
+.env
+.env.*
+*.pem
+*.key
